@@ -1,0 +1,44 @@
+# Virtual environments
+launch/venv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (don't accidentally commit recordings)
+*.tif
+*.tiff
+*.vsi
+*.ets
+
+# Outputs
+*.xlsx
+*.csv
+*.png
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
